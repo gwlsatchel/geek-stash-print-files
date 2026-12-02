@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 264 284">
+  <!-- Geek Stash hexagon mark, redrawn as vector shapes (same proportions as the original logo).
+       Change the two fill colours for different backgrounds: G = #191715 on light, #f7efe6 on dark. S = #fd7d02. -->
+  <path id="g" fill="#191715" d="M136 7 L241 60 L200 84 L139 56 L50 100 L50 189 L129 232 L210 190 L210 155 L156 129 L170 122 L256 122 L256 209 L129 277 L8 209 L8 75 Z"/>
+  <path id="s" fill="#fd7d02" d="M139 72 L182 92 L120 124 L195 162 L195 184 L129 217 L81 191 L128 172 L65 144 L65 108 Z"/>
+</svg>
